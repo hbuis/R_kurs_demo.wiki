@@ -1,1 +1,1 @@
-Welcome to the R_kurs_demo wiki!
+Velkommen til R_kurs_demo wikien!
